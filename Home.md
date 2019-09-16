@@ -1,3 +1,3 @@
 Welcome to the espresso-controller wiki!
 
-*  - explains the build procedure for the firmware
+* [build firmware](https://github.com/stellarshenson/espresso-controller/wiki/build-firmware) - explains the build procedure for the firmware
